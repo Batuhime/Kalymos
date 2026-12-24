@@ -61,8 +61,7 @@ Oyundan sonra Kalymos, FPS'i ekran kartının mı, işlemcinin mi yoksa ısınma
 | **Son işlemler** | Son açılan uygulamaları ve Kalymos'un yaptıklarını gösterir. |
 | **Pano geçmişi** | Açarsan kopyaladığın son 100 metni tutar. Diske yazmaz, Kalymos kapanınca silinir. |
 
-> [!NOTE]
-> FPS göstergesi oyuna müdahale etmez, ayrı bir penceredir. Yine de VALORANT ve FACEIT'te kapalı tut.
+> **Dikkat:** FPS göstergesi oyuna müdahale etmez, ayrı bir penceredir. Yine de VALORANT ve FACEIT'te kapalı tut.
 
 ### Büyük dosyalar
 
@@ -74,8 +73,7 @@ Her kutu bir dosya. Kutu ne kadar büyükse dosya o kadar yer kaplar.
 
 <img src="gorseller/hiz-testi.png" alt="Canlı göstergeli hız testi">
 
-> [!IMPORTANT]
-> Hız testi M-Lab sunucularını kullanır. M-Lab, **IP adresini, tarihi ve sonucu herkese açık ve süresiz yayınlar**. Sen onay kutusunu işaretlemeden test başlamaz. 100 Mbps hatta 250 MB'a kadar veri harcayabilir.
+> **Gizlilik:** Hız testi M-Lab sunucularını kullanır. M-Lab, **IP adresini, tarihi ve sonucu herkese açık ve süresiz yayınlar**. Sen onay kutusunu işaretlemeden test başlamaz. 100 Mbps hatta 250 MB'a kadar veri harcayabilir.
 
 ## Bakım
 
