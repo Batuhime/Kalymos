@@ -6,7 +6,7 @@
 
 <a href="https://github.com/Batuhime/Kalymos/releases/latest/download/Kalymos.exe"><img src="gorseller/indir.png" width="206" alt="Kalymos'u indir"></a>
 
-Windows 10 ve 11 (64 bit) · Kurulum gerekmez · [Tüm sürümler](https://github.com/Batuhime/Kalymos/releases)
+Windows 10 ve 11 (64 bit) · Kurulum zorunlu değil · [Tüm sürümler](https://github.com/Batuhime/Kalymos/releases)
 
 <img src="gorseller/kalymos.webp" width="900" alt="Kalymos oyun modunu açıyor, ardından ayarları geri alıyor">
 
@@ -18,9 +18,11 @@ Windows 10 ve 11 (64 bit) · Kurulum gerekmez · [Tüm sürümler](https://githu
 2. Bir mod seç, kapanmasını istediğin uygulamaları işaretle.
 3. Oyununu seçip **Optimize et ve oyna**'ya bas.
 
-Oyunu kapattığında değişen ayarlar kendiliğinden eski haline döner. Oyun seçmeden başlattıysan **Bitir ve geri al**'a basman yeterli.
+Kalymos, mod ve uygulama seçimini her oyun için ayrı hatırlar. Oyunu kapattığında değişen ayarlar kendiliğinden eski haline döner. Oyun seçmeden başlattıysan **Bitir ve geri al**'a basman yeterli.
 
 Steam ve Epic oyunları, Lunar Client ve Riot Client listeye kendiliğinden gelir. Diğerlerini **Oyun ekle** ile eklersin.
+
+Kalymos'u Başlat menüsünde görmek istersen uygulamadaki **Sisteme kur**'a bas.
 
 ## Modlar
 
@@ -33,7 +35,7 @@ Steam ve Epic oyunları, Lunar Client ve Riot Client listeye kendiliğinden geli
 | Seçtiğin uygulamaları kapatır | | ✓ | ✓ |
 | Arama, SysMain ve telemetri hizmetlerini durdurur | | ✓ | ✓ |
 | Yazdırma, harita ve hata raporlama hizmetlerini durdurur | | | ✓ |
-| RAM boşaltır | | | ✓ |
+| RAM boşaltır (açık bir oyun varsa atlar) | | | ✓ |
 
 ## FPS'ini ne sınırlıyor?
 
@@ -41,7 +43,41 @@ Oyundan sonra Kalymos, FPS'i ekran kartının mı, işlemcinin mi yoksa ısınma
 
 <img src="gorseller/rapor.png" alt="Oyun sonu raporu: FPS'i ekran kartı sınırlıyor">
 
-## Diğer araçlar
+## Araçlar
+
+<img src="gorseller/araclar.png" alt="Araçlar sayfası">
+
+| Araç | Ne yapar? |
+|:--|:--|
+| **FPS göstergesi ve testi** | Oyunda FPS'i, en düşük %1'i ve sıcaklığı köşede gösterir. İki ölçüm yapıp Oyun Modu'nun sende ne değiştirdiğini karşılaştırır. |
+| **Yedek al** | Klasörlerini USB'ye ya da başka diske kopyalar. Sonraki yedekte yalnızca değişenler gider. |
+| **Klasör düzenle** | Masaüstünü ya da seçtiğin klasörü dosya türüne göre toplar. Son düzenleme geri alınabilir. |
+| **Uygulama listesi** | Formattan önce uygulamalarını listeler, sonra seçtiklerini winget ile geri kurar. |
+| **Disk ve Windows onarma** | Disk hatalarını tarar, bozulan Windows dosyalarını onarır. |
+| **İnternet testi** | İndirme ve yükleme hızını, ping'i, paket kaybını ve DNS süresini ölçer. |
+| **Büyük dosyalar** | Diski neyin doldurduğunu klasör ağacı ve renkli haritayla gösterir. Hiçbir şeyi silmez. |
+| **Sıkıştır ve aç** | 7z ve ZIP oluşturur, RAR, ZIP ve 7z açar. 7z arşivine parola koyabilirsin. |
+| **Sürücüler** | Sürücüleri listeler, yedekler ve geri yükler. Ekran kartı sürücüsünü temizleme özelliği **deneyseldir**. 0.11.0 sürümünde bu ekran açılmıyor. |
+| **Son işlemler** | Son açılan uygulamaları ve Kalymos'un yaptıklarını gösterir. |
+| **Pano geçmişi** | Açarsan kopyaladığın son 100 metni tutar. Diske yazmaz, Kalymos kapanınca silinir. |
+
+> [!NOTE]
+> FPS göstergesi oyuna müdahale etmez, ayrı bir penceredir. Yine de VALORANT ve FACEIT'te kapalı tut.
+
+### Büyük dosyalar
+
+Her kutu bir dosya. Kutu ne kadar büyükse dosya o kadar yer kaplar.
+
+<img src="gorseller/buyuk-dosyalar.png" alt="Klasör ağacı ve renkli disk haritası">
+
+### İnternet hız testi
+
+<img src="gorseller/hiz-testi.png" alt="Canlı göstergeli hız testi">
+
+> [!IMPORTANT]
+> Hız testi M-Lab sunucularını kullanır. M-Lab, **IP adresini, tarihi ve sonucu herkese açık ve süresiz yayınlar**. Sen onay kutusunu işaretlemeden test başlamaz. 100 Mbps hatta 250 MB'a kadar veri harcayabilir.
+
+## Bakım
 
 ### Temizlik
 
@@ -68,7 +104,7 @@ Erişim engellerini aşmak için [GoodbyeDPI](https://github.com/ValdikSS/Goodby
 ## Sık sorulanlar
 
 **FPS'im ne kadar artar?**<br>
-Bilgisayarına ve oyuna bağlı, bu yüzden sayı vermiyoruz. Arka plan işlemciyi yoruyorsa fark görebilirsin. Sınır ekran kartındaysa oyunun grafik ayarları daha çok işe yarar.
+Bilgisayarına ve oyuna bağlı, bu yüzden sayı vermiyoruz. **FPS göstergesi ve testi** ile kendi bilgisayarında önce ve sonra ölçebilirsin. Arka plan işlemciyi yoruyorsa fark görebilirsin. Sınır ekran kartındaysa oyunun grafik ayarları daha çok işe yarar.
 
 **Windows neden "Bilinmeyen yayımcı" diyor?**<br>
 Kalymos'un ücretli bir kod imzalama sertifikası yok. Dosyayı bu sayfadan indirdiysen **Ek bilgi**, ardından **Yine de çalıştır** ile açabilirsin.
@@ -89,7 +125,7 @@ Yeni sürüm çıkınca uygulamada **Güncelle** düğmesi görünür. İndirile
 
 <div align="center">
 
-Batuhime tarafından yapıldı · [Sorun bildir](https://github.com/Batuhime/Kalymos/issues) · [Kullanılan bileşenlerin lisansları](LISANSLAR.txt)
+Batuhime tarafından yapıldı · [Sorun bildir](https://github.com/Batuhime/Kalymos/issues) · [Kullanılan bileşenlerin lisansları](https://github.com/Batuhime/Kalymos/releases/latest/download/LISANSLAR.txt)
 
 Ekran görüntüleri örnek verilerle hazırlandı.
 
