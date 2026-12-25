@@ -43,6 +43,14 @@ Oyundan sonra Kalymos, FPS'i ekran kartının mı, işlemcinin mi yoksa ısınma
 
 <img src="gorseller/rapor.png" alt="Oyun sonu raporu: FPS'i ekran kartı sınırlıyor">
 
+## Uygulamalar
+
+14 kategoride 175 uygulamadan istediklerini işaretle, tek tuşla kur. Yeni kurulan bir bilgisayar için temel uygulamaları **Sıfır bilgisayar paketi** ile tek seferde seçersin. Batuhime'ın önerdiği tarayıcı ve eklentiler de burada.
+
+Uygulamalar Microsoft'un winget aracıyla, üreticilerinin kendi adreslerinden indirilir. Kurduğunda lisans sözleşmelerini kabul etmiş olursun.
+
+<img src="gorseller/uygulamalar.png" alt="Uygulamalar sayfası">
+
 ## Araçlar
 
 <img src="gorseller/araclar.png" alt="Araçlar sayfası">
@@ -57,7 +65,7 @@ Oyundan sonra Kalymos, FPS'i ekran kartının mı, işlemcinin mi yoksa ısınma
 | **İnternet testi** | İndirme ve yükleme hızını, ping'i, paket kaybını ve DNS süresini ölçer. |
 | **Büyük dosyalar** | Diski neyin doldurduğunu klasör ağacı ve renkli haritayla gösterir. Hiçbir şeyi silmez. |
 | **Sıkıştır ve aç** | 7z ve ZIP oluşturur, RAR, ZIP ve 7z açar. 7z arşivine parola koyabilirsin. |
-| **Sürücüler** | Sürücüleri listeler, yedekler ve geri yükler. Ekran kartı sürücüsünü temizleme özelliği **deneyseldir**. 0.11.0 sürümünde bu ekran açılmıyor. |
+| **Sürücüler** | Sürücüleri listeler, yedekler ve geri yükler. Ekran kartı sürücüsünü temizleme özelliği **deneyseldir**. |
 | **Son işlemler** | Son açılan uygulamaları ve Kalymos'un yaptıklarını gösterir. |
 | **Pano geçmişi** | Açarsan kopyaladığın son 100 metni tutar. Diske yazmaz, Kalymos kapanınca silinir. |
 
@@ -91,13 +99,17 @@ Animasyonlar, Başlat menüsü önerileri ve reklam kimliği gibi 8 Windows ayar
 
 ### Sağlık
 
-Disklerin ve pilin durumunu donanımın kendi kayıtlarından okur. Yedek almanı gerektiren bir sorun görürse söyler.
+Disklerin ve pilin durumunu donanımın kendi kayıtlarından okur, RAM, anakart ve BIOS bilgilerini gösterir. Yedek almanı gerektiren bir sorun görürse söyler. İstersen canlı sıcaklığı açabilirsin. İşlemci değeri yaklaşıktır ve bazı bilgisayarlarda görünmez.
 
-<img src="gorseller/saglik.png" alt="Disk ve pil sağlığı">
+<img src="gorseller/saglik.png" alt="Sıcaklık, pil ve disk sağlığı">
 
-### Erişim
+## İnternet erişimi
 
-Erişim engellerini aşmak için [GoodbyeDPI](https://github.com/ValdikSS/GoodbyeDPI)'yi resmi sayfasından indirip çalıştırır. FPS'e etkisi yoktur. Bazı antivirüsler uyarı verebilir.
+Erişim engellerini aşmak için [GoodbyeDPI](https://github.com/ValdikSS/GoodbyeDPI)'yi resmi sayfasından indirip çalıştırır. Tüm sitelerde ya da yalnızca seçtiklerinde çalışır, istersen Windows ile birlikte açılır.
+
+FPS'e etkisi yoktur. Bazı antivirüsler uyarı verebilir. VALORANT ya da FACEIT oynuyorsan kapalı tut.
+
+<img src="gorseller/erisim.png" alt="İnternet erişimi sayfası">
 
 ## Sık sorulanlar
 
@@ -123,7 +135,7 @@ Yeni sürüm çıkınca uygulamada **Güncelle** düğmesi görünür. İndirile
 
 <div align="center">
 
-Batuhime tarafından yapıldı · [Sorun bildir](https://github.com/Batuhime/Kalymos/issues) · [Kullanılan bileşenlerin lisansları](https://github.com/Batuhime/Kalymos/releases/latest/download/LISANSLAR.txt)
+Batuhime tarafından yapıldı · [Sorun bildir](https://github.com/Batuhime/Kalymos/issues) · [Kullanılan bileşenlerin lisansları](LISANSLAR.txt)
 
 Ekran görüntüleri örnek verilerle hazırlandı.
 
