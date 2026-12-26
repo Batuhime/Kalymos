@@ -111,6 +111,20 @@ FPS'e etkisi yoktur. Bazı antivirüsler uyarı verebilir. VALORANT ya da FACEIT
 
 <img src="gorseller/erisim.png" alt="İnternet erişimi sayfası">
 
+## Android
+
+Telefon için hafif sürüm: temizlik, şifreli DNS ve Discord erişimi. Android 8 ve üstünde çalışır, 230 KB.
+
+**[Kalymos.apk dosyasını indir](https://github.com/Batuhime/Kalymos/raw/main/android/Kalymos.apk)**
+
+- **Temizlik:** Uygulama önbelleklerini, eski geçici dosyaları ve inen APK'ları temizler, büyük dosyaları listeler. Dosyaları silmeden önce sorar.
+- **DNS:** Cloudflare, Google, Quad9, AdGuard ya da Yandex. Sorgular şifreli gider.
+- **Discord:** Ağın Discord uygulamasını engelliyorsa bağlantıyı bölerek açmayı dener. Verin başka bir sunucuya gitmez. Her sağlayıcıda çalışmayabilir.
+
+Kurarken Android "bilinmeyen kaynak" izni ister, çünkü uygulama Play Store'da değil. DNS'i Android VPN olarak gösterir ve başka bir VPN ile aynı anda çalışmaz. Yeni sürüm çıkınca uygulamada **Güncelle** düğmesi görünür.
+
+<img src="gorseller/android.png" width="270" alt="Kalymos Android DNS sayfası">
+
 ## Sık sorulanlar
 
 **FPS'im ne kadar artar?**<br>
