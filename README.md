@@ -126,6 +126,9 @@ Her kutu bir dosya. Kutu ne kadar büyükse dosya o kadar yer kaplar.
 | Eklenti | Ne yapar? |
 |:--|:--|
 | **Zamanlı kapatma** | Bilgisayarı seçtiğin süre sonunda kapatır ya da yeniden başlatır. Süre dolunca açık uygulamalar zorla kapanır. |
+| **CS2 Optimizer** | Ekran kartına ve monitörüne göre CS2 görüntü ayarlarını önerir, sen onaylayınca oyunun ayar dosyasına yazar. Tuşlarına dokunmaz, sorunlu olanları gösterir. Eski ayarlarına tek tuşla dönersin. Kalymos 0.30.0 ister. |
+
+<img src="gorseller/cs2-optimizer.png" width="700" alt="CS2 Optimizer önerdiği ayarları listeliyor">
 
 ## Bakım
 
