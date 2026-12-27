@@ -50,7 +50,9 @@ Oyundan sonra Kalymos, FPS'i ekran kartının mı yoksa işlemcinin mi sınırla
 
 ## Oyun içi panel
 
-Oyundayken **Ctrl + Shift + K**'ye bas. Oyundan çıkmadan uygulamaların sesini, hoparlörü, Oyun Modu'nu, FPS göstergesini ve makroları ayarlarsın. Panelin görünmesi için oyunu kenarlıksız pencere modunda çalıştır.
+Oyundayken **Ctrl + Shift + K**'ye bas. Oyundan çıkmadan uygulamaların sesini, hoparlörü, Oyun Modu'nu, FPS göstergesini ve makroları ayarlarsın. Panelin açılması için oyunu tam ekran pencere (kenarlıksız) modunda çalıştır, tam ekranda oyun küçüleceği için açılmaz.
+
+Yalnızca FPS göstergesini açıp kapatmak için **Ctrl + Shift + F10** yeterli, tam ekranda da oyunu küçültmez. Bu kısayol Kalymos 0.31.0 ile geldi.
 
 <img src="gorseller/panel.png" width="380" alt="Oyun içi panel: Oyun Modu, uygulama sesleri, FPS ve makrolar">
 
