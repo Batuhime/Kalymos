@@ -117,6 +117,16 @@ Her kutu bir dosya. Kutu ne kadar büyükse dosya o kadar yer kaplar.
 
 > **Gizlilik:** Hız testi M-Lab sunucularını kullanır. M-Lab, **IP adresini, tarihi ve sonucu herkese açık ve süresiz yayınlar**. Sen onay kutusunu işaretlemeden test başlamaz. 100 Mbps hatta 250 MB'a kadar veri harcayabilir.
 
+## Eklentiler
+
+İsteğe bağlı özellikler uygulamanın içinde gelmez, Eklentiler sayfasından tek tek indirilir ve kaldırılır. İndirmediğin eklenti yer kaplamaz. Kalymos 0.27.0 ve sonrasında var.
+
+<img src="gorseller/eklentiler.png" alt="Eklentiler sayfası">
+
+| Eklenti | Ne yapar? |
+|:--|:--|
+| **Zamanlı kapatma** | Bilgisayarı seçtiğin süre sonunda kapatır ya da yeniden başlatır. Süre dolunca açık uygulamalar zorla kapanır. |
+
 ## Bakım
 
 ### Temizlik
