@@ -1,6 +1,6 @@
 {
-  "code": 5,
-  "version": "0.4.0",
-  "sha256": "dc1f83241acf6f89e31f45c940034834a0ba7d089c7a79cb142d2395b0af705d",
-  "notes": "Uygulama içinden güncelleme geldi."
+  "code": 6,
+  "version": "0.5.0",
+  "sha256": "7d85c66121769aa5188f7567d20e0cbde3b645a91927f324833f16aacbb0d3bf",
+  "notes": "Telefon sayfası: RAM, pil ve depolama durumu. Hakkında bölümü ve sürüm numarası."
 }
