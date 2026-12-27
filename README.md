@@ -6,7 +6,7 @@
 
 <a href="https://github.com/Batuhime/Kalymos/releases/latest/download/Kalymos.exe"><img src="gorseller/indir.png" width="206" alt="Kalymos'u indir"></a>
 
-Windows 10 ve 11 (64 bit) · Kurulum zorunlu değil · [Tüm sürümler](https://github.com/Batuhime/Kalymos/releases)
+Windows 10 ve 11 (64 bit) · Türkçe ve English · Kurulum zorunlu değil · [Tüm sürümler](https://github.com/Batuhime/Kalymos/releases)
 
 <img src="gorseller/kalymos.webp" width="900" alt="Kalymos oyun modunu açıyor, ardından ayarları geri alıyor">
 
@@ -28,20 +28,53 @@ Kalymos'u Başlat menüsünde görmek istersen uygulamadaki **Sisteme kur**'a ba
 
 | Ne yapar? | Dengeli | Performans | Maksimum |
 |:--|:-:|:-:|:-:|
-| Yüksek performans güç planına geçer | ✓ | ✓ | ✓ |
 | Xbox arka plan kaydını kapatır | ✓ | ✓ | ✓ |
-| Bilinen arka plan uygulamalarının önceliğini düşürür | ✓ | ✓ | ✓ |
+| Arka plan uygulamalarının önceliğini düşürür | ✓ | ✓ | ✓ |
+| Yüksek performans güç planına geçer | | Donanımına uygunsa | ✓ |
 | Windows animasyonlarını ve saydamlığı kapatır | | ✓ | ✓ |
 | Seçtiğin uygulamaları kapatır | | ✓ | ✓ |
-| Arama, SysMain ve telemetri hizmetlerini durdurur | | ✓ | ✓ |
-| Yazdırma, harita ve hata raporlama hizmetlerini durdurur | | | ✓ |
-| RAM boşaltır (açık bir oyun varsa atlar) | | | ✓ |
+| Arama, telemetri ve harita hizmetlerini durdurur | | | ✓ |
+| RAM çok doluysa boşaltır (açık bir oyun varsa atlar) | | | ✓ |
+
+Hangisini seçeceğini bilmiyorsan **Bu PC'ye göre ayarla**'ya bas. Kalymos donanımına bakıp uygun modu nedeniyle birlikte önerir ve hiçbir bilgiyi dışarı göndermez. Adımları tek tek de kapatabilirsin.
+
+> **Dikkat:** Maksimum **deneyseldir**. Bazı bilgisayarlarda takılmaya yol açabilir ya da FPS'i düşürebilir.
 
 ## FPS'ini ne sınırlıyor?
 
-Oyundan sonra Kalymos, FPS'i ekran kartının mı, işlemcinin mi yoksa ısınmanın mı sınırladığını söyler ve ne yapabileceğini yazar. Bu rapor NVIDIA ekran kartlarında çalışır.
+Oyundan sonra Kalymos, FPS'i ekran kartının mı yoksa işlemcinin mi sınırladığını söyler ve ne yapabileceğini yazar. NVIDIA, AMD ve Intel ekran kartlarında çalışır. Isınmadan kaynaklanan yavaşlamayı yalnızca NVIDIA'da görebilir.
 
 <img src="gorseller/rapor.png" alt="Oyun sonu raporu: FPS'i ekran kartı sınırlıyor">
+
+**FPS'i karşılaştır** ile Oyun Modu kapalıyken ve açıkken ölçüm yapabilirsin. FPS düşerse Kalymos modu kendiliğinden kapatır.
+
+## Oyun içi panel
+
+Oyundayken **Ctrl + Shift + K**'ye bas. Oyundan çıkmadan uygulamaların sesini, hoparlörü, Oyun Modu'nu, FPS göstergesini ve makroları ayarlarsın. Panelin görünmesi için oyunu kenarlıksız pencere modunda çalıştır.
+
+<img src="gorseller/panel.png" width="380" alt="Oyun içi panel: Oyun Modu, uygulama sesleri, FPS ve makrolar">
+
+> **Dikkat:** Panel ve FPS göstergesi oyuna müdahale etmez, ayrı birer penceredir. Yine de VALORANT ve FACEIT'te kapalı tut.
+
+## İndirmeler
+
+Tarayıcı eklentisi bir sayfadaki videoları, resimleri ve dosyaları listeler, seçtiklerini Kalymos indirir. Sayfanın sağ altındaki düğmeyle ya da **Alt + K** ile açılır. Bağlantı koparsa indirme kaldığı yerden sürer. Site izin veriyorsa dosya parçalara bölünerek iner.
+
+Brave, Chrome ve Edge'de çalışır. Kurulumu üç adım, hepsi **İndirmeler** sayfasında yazıyor.
+
+<img src="gorseller/indirmeler.png" alt="İndirmeler sayfası">
+
+<img src="gorseller/eklenti.png" width="400" alt="Tarayıcı eklentisi sayfadaki resimleri listeliyor">
+
+YouTube ve Netflix gibi sitelerin korumalı videoları ile canlı yayınlar indirilemez.
+
+## Makrolar
+
+Senin yerine tıklar ya da tuşa basar. Hızı, tıklanacak noktayı, başlatma tuşunu ve ne zaman duracağını sen seçersin. Kalymos her açıldığında makrolar kapalı gelir.
+
+<img src="gorseller/makrolar.png" alt="Makrolar sayfası: otomatik tıklama ayarları">
+
+> **Dikkat:** Çevrimiçi oyunların çoğunda otomatik tıklama yasaktır ve hesabın kapatılabilir. VALORANT ve FACEIT'te kullanma.
 
 ## Uygulamalar
 
@@ -57,21 +90,22 @@ Uygulamalar Microsoft'un winget aracıyla, üreticilerinin kendi adreslerinden i
 
 | Araç | Ne yapar? |
 |:--|:--|
-| **FPS göstergesi ve testi** | Oyunda FPS'i, en düşük %1'i ve sıcaklığı köşede gösterir. İki ölçüm yapıp Oyun Modu'nun sende ne değiştirdiğini karşılaştırır. |
-| **Yedek al** | Klasörlerini USB'ye ya da başka diske kopyalar. Sonraki yedekte yalnızca değişenler gider. |
-| **Klasör düzenle** | Masaüstünü ya da seçtiğin klasörü dosya türüne göre toplar. Son düzenleme geri alınabilir. |
-| **Uygulama listesi** | Formattan önce uygulamalarını listeler, sonra seçtiklerini winget ile geri kurar. |
-| **Disk ve Windows onarma** | Disk hatalarını tarar, bozulan Windows dosyalarını onarır. |
-| **İnternet testi** | İndirme ve yükleme hızını, ping'i, paket kaybını ve DNS süresini ölçer. |
-| **Büyük dosyalar** | Diski neyin doldurduğunu klasör ağacı ve renkli haritayla gösterir. Hiçbir şeyi silmez. |
-| **Sıkıştır ve aç** | 7z ve ZIP oluşturur, RAR, ZIP ve 7z açar. 7z arşivine parola koyabilirsin. |
-| **Sürücüler** | Sürücüleri listeler, yedekler ve geri yükler. Ekran kartı sürücüsünü temizleme özelliği **deneyseldir**. |
-| **Son işlemler** | Son açılan uygulamaları ve Kalymos'un yaptıklarını gösterir. |
-| **Pano geçmişi** | Açarsan kopyaladığın son 100 metni tutar. Diske yazmaz, Kalymos kapanınca silinir. |
+| **Oyunda FPS göster** | FPS'i, en düşük %1'i ve sıcaklığı köşede gösterir. Oyun Modu'nun sende ne değiştirdiğini ölçer. |
+| **Sesleri ayarla** | Oyunu, Discord'u ve müziği ayrı ayrı açıp kısar. Hoparlör ve mikrofonu seçer. |
+| **Windows'u ve diski onar** | Disk hatalarını tarar, bozulan Windows dosyalarını onarır. |
+| **İnternetimi test et** | İndirme ve yükleme hızını, ping'i, paket kaybını ve DNS süresini ölçer. |
+| **Ekran kartı ve sürücüler** | Sürücüleri listeler, yedekler ve geri yükler. Ekran kartı sürücüsünü temizleme özelliği **deneyseldir**. |
+| **Diskimi ne dolduruyor?** | En çok yer kaplayan klasörleri ve dosyaları gösterir. Hiçbir şeyi silmez. |
+| **Dağınık klasörü topla** | Masaüstünü ya da seçtiğin klasörü dosya türüne göre toplar. Son düzenleme geri alınabilir. |
+| **Sıkıştır ya da arşiv aç** | 7z ve ZIP oluşturur, RAR, ZIP ve 7z açar. 7z arşivine parola koyabilirsin. |
+| **Dosyalarımı yedekle** | Klasörlerini USB'ye ya da başka diske kopyalar. Sonraki yedekte yalnızca değişenler gider. |
+| **Uygulamalarımı geri kur** | Formattan önce uygulamalarını listeler, sonra seçtiklerini winget ile geri kurar. |
+| **Ne yapıldı?** | Son açılan uygulamaları ve Kalymos'un yaptıklarını gösterir. |
+| **Görünümü değiştir** | Tema, masaüstü resmi, fare imleci ve masaüstü simgeleri. Geri alınabilir. |
+| **Uzaktan bağlan** | Windows Hızlı Yardım ya da Chrome Uzaktan Masaüstü ile başka bir bilgisayarın ekranını açar. |
+| **Kopyaladıklarım** | Açarsan kopyaladığın son 100 metni tutar. Diske yazmaz, Kalymos kapanınca silinir. |
 
-> **Dikkat:** FPS göstergesi oyuna müdahale etmez, ayrı bir penceredir. Yine de VALORANT ve FACEIT'te kapalı tut.
-
-### Büyük dosyalar
+### Diskimi ne dolduruyor?
 
 Her kutu bir dosya. Kutu ne kadar büyükse dosya o kadar yer kaplar.
 
@@ -111,6 +145,13 @@ FPS'e etkisi yoktur. Bazı antivirüsler uyarı verebilir. VALORANT ya da FACEIT
 
 <img src="gorseller/erisim.png" alt="İnternet erişimi sayfası">
 
+## Ayarlar
+
+- **Görünüm:** Koyu, açık ya da Windows ile aynı tema.
+- **Dil:** Türkçe ya da English.
+- **Discord:** Açarsan profilinde Kalymos görünür. Giriş istemez, mesajlarını göremez, oyun adını gizleyebilirsin. Kapalı gelir.
+- Windows ile birlikte açılma ve güncellemeler de burada.
+
 ## Android
 
 Telefon için hafif sürüm: temizlik, şifreli DNS ve Discord erişimi. Android 8 ve üstünde çalışır, 230 KB.
@@ -129,7 +170,7 @@ Kurarken Android "bilinmeyen kaynak" izni ister, çünkü uygulama Play Store'da
 ## Sık sorulanlar
 
 **FPS'im ne kadar artar?**<br>
-Bilgisayarına ve oyuna bağlı, bu yüzden sayı vermiyoruz. **FPS göstergesi ve testi** ile kendi bilgisayarında önce ve sonra ölçebilirsin. Arka plan işlemciyi yoruyorsa fark görebilirsin. Sınır ekran kartındaysa oyunun grafik ayarları daha çok işe yarar.
+Bilgisayarına ve oyuna bağlı, bu yüzden sayı vermiyoruz. **FPS'i karşılaştır** ile kendi bilgisayarında ölçebilirsin. Arka plan işlemciyi yoruyorsa fark görebilirsin. Sınır ekran kartındaysa oyunun grafik ayarları daha çok işe yarar.
 
 **Windows neden "Bilinmeyen yayımcı" diyor?**<br>
 Kalymos'un ücretli bir kod imzalama sertifikası yok. Dosyayı bu sayfadan indirdiysen **Ek bilgi**, ardından **Yine de çalıştır** ile açabilirsin.
