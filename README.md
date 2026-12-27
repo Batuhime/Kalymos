@@ -119,6 +119,7 @@ Telefon için hafif sürüm: temizlik, şifreli DNS ve Discord erişimi. Android
 
 - **Temizlik:** Uygulama önbelleklerini, eski geçici dosyaları ve inen APK'ları temizler, büyük dosyaları listeler. Dosyaları silmeden önce sorar.
 - **DNS:** Cloudflare, Google, Quad9, AdGuard ya da Yandex. Sorgular şifreli gider.
+- **Telefon:** RAM, depolama, pil sıcaklığı ve pil durumunu gösterir.
 - **Discord:** Ağın Discord uygulamasını engelliyorsa bağlantıyı bölerek açmayı dener. Verin başka bir sunucuya gitmez. Her sağlayıcıda çalışmayabilir.
 
 Kurarken Android "bilinmeyen kaynak" izni ister, çünkü uygulama Play Store'da değil. DNS'i Android VPN olarak gösterir ve başka bir VPN ile aynı anda çalışmaz. Yeni sürüm çıkınca uygulamada **Güncelle** düğmesi görünür.
