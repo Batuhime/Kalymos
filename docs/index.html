@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kalymos: Windows için ücretsiz oyun modu</title>
+<meta name="description" content="Kalymos, oyuna girmeden önce Windows'u hazırlar, oyundan çıkınca ayarlarını geri alır. Temizlik, disk ve pil sağlığı, indirme yöneticisi ve oyun içi panel tek uygulamada. Ücretsiz.">
+<meta name="theme-color" content="#12586a">
+<link rel="canonical" href="https://batuhime.github.io/Kalymos/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://batuhime.github.io/Kalymos/">
+<meta property="og:title" content="Kalymos">
+<meta property="og:description" content="Oyuna girmeden önce Windows'u hazırlar, oyundan çıkınca ayarlarını geri alır. Ücretsiz.">
+<meta property="og:image" content="https://batuhime.github.io/Kalymos/gorsel/paylasim.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="gorsel/simge.png">
+<link rel="preload" href="font/barlow-condensed-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stil.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="atla" href="#icerik">İçeriğe geç</a>
+
+<header class="giris" id="ust">
+  <canvas id="deniz" aria-hidden="true"></canvas>
+  <nav class="serit" aria-label="Ana menü">
+    <a class="logo" href="#ust">Kalymos</a>
+    <div class="baglantilar">
+      <a href="#modlar">Modlar</a>
+      <a href="#ozellikler">Özellikler</a>
+      <a href="#android">Android</a>
+      <a href="#sorular">Sorular</a>
+      <a href="https://github.com/Batuhime/Kalymos">GitHub</a>
+    </div>
+  </nav>
+
+  <div class="sahne">
+    <div class="soz">
+      <h1>Oyuna dalmadan önce Windows'u hazırla</h1>
+      <p>Kalymos arka planı susturur ve Windows'u oyuna göre ayarlar. Oyundan çıkınca ayarlarını kendiliğinden geri alır.</p>
+      <div class="dugmeler">
+        <a class="dugme" href="https://github.com/Batuhime/Kalymos/releases/latest/download/Kalymos.exe">Windows için indir</a>
+        <a class="dugme ikinci" href="#android">Android sürümü</a>
+      </div>
+      <p class="kucuk">Ücretsiz. Windows 10 ve 11, 64 bit. Kurulum zorunlu değil.<span id="surum"></span></p>
+    </div>
+
+    <div class="dalis">
+      <button id="cekirdek" type="button">
+        <span id="derinlik">0 m</span>
+        <span id="eylem">Optimize et</span>
+      </button>
+      <div class="secim" role="group" aria-label="Mod seç">
+        <button type="button" data-mod="dengeli" aria-pressed="false">Dengeli</button>
+        <button type="button" data-mod="performans" aria-pressed="true">Performans</button>
+        <button type="button" data-mod="maksimum" aria-pressed="false">Maksimum</button>
+      </div>
+      <p id="durum" role="status">Bir mod seç ve halkaya bas. Bu bir örnek, bilgisayarında hiçbir şey değişmez.</p>
+    </div>
+  </div>
+</header>
+
+<main id="icerik">
+  <section id="modlar">
+    <div class="baslik">
+      <h2>Ne kadar derine ineceğini sen seçersin</h2>
+      <p>Kararsızsan <b>Bu PC'ye göre ayarla</b>'ya bas. Kalymos donanımına bakar ve uygun modu nedeniyle birlikte önerir. Adımları tek tek de kapatabilirsin.</p>
+    </div>
+    <table>
+      <thead>
+        <tr><th scope="col">Ne yapar?</th><th scope="col">Dengeli</th><th scope="col">Performans</th><th scope="col">Maksimum</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Xbox arka plan kaydını kapatır</th><td>✓</td><td>✓</td><td>✓</td></tr>
+        <tr><th scope="row">Arka plan uygulamalarının önceliğini düşürür</th><td>✓</td><td>✓</td><td>✓</td></tr>
+        <tr><th scope="row">Yüksek performans güç planına geçer</th><td><i>Hayır</i></td><td><small>Donanımına uygunsa</small></td><td>✓</td></tr>
+        <tr><th scope="row">Windows animasyonlarını ve saydamlığı kapatır</th><td><i>Hayır</i></td><td>✓</td><td>✓</td></tr>
+        <tr><th scope="row">Seçtiğin uygulamaları kapatır</th><td><i>Hayır</i></td><td>✓</td><td>✓</td></tr>
+        <tr><th scope="row">Arama, telemetri ve harita hizmetlerini durdurur</th><td><i>Hayır</i></td><td><i>Hayır</i></td><td>✓</td></tr>
+        <tr><th scope="row">RAM çok doluysa boşaltır</th><td><i>Hayır</i></td><td><i>Hayır</i></td><td>✓</td></tr>
+      </tbody>
+    </table>
+    <p class="not">Maksimum deneyseldir. Bazı bilgisayarlarda takılmaya yol açabilir ya da FPS'i düşürebilir.</p>
+  </section>
+
+  <section class="rapor">
+    <div class="baslik">
+      <h2>FPS'ini neyin sınırladığını söyler</h2>
+      <p>Oyundan sonra sınırın ekran kartında mı yoksa işlemcide mi olduğunu yazar, ne yapabileceğini önerir. <b>FPS'i karşılaştır</b> ile modun sende işe yarayıp yaramadığını ölçersin. FPS düşerse mod kendiliğinden kapanır.</p>
+    </div>
+    <div class="ekran"><img src="gorsel/rapor.webp" width="1600" height="918" loading="lazy" alt="Oyun sonu raporu: FPS'i ekran kartı sınırlıyor, DLSS ve çözünürlük önerileri"></div>
+  </section>
+
+  <section class="panel">
+    <div>
+      <h2>Oyundan çıkmadan her şey elinin altında</h2>
+      <p>Oyundayken <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>K</kbd> tuşlarına bas. Discord'u kıs, kulaklığa geç, Oyun Modu'nu aç, FPS'i köşede göster.</p>
+      <p>Panelin görünmesi için oyunu kenarlıksız pencere modunda çalıştır. Oyuna müdahale etmez, ayrı bir penceredir. Yine de VALORANT ve FACEIT'te kapalı tut.</p>
+    </div>
+    <img src="gorsel/panel.webp" width="860" height="1332" loading="lazy" alt="Oyun içi panel: Oyun Modu düğmesi, uygulama sesleri, hoparlör, mikrofon, FPS ve makro anahtarları">
+  </section>
+
+  <section id="ozellikler">
+    <div class="baslik">
+      <h2>Bilgisayarın geri kalanına da bakar</h2>
+      <p>Temizlikten indirmeye kadar hepsi aynı uygulamada, Türkçe ve İngilizce.</p>
+    </div>
+    <div class="gezgin">
+      <div class="sekmeler" role="tablist" aria-label="Özellikler">
+        <button role="tab" type="button" id="s-temizlik" aria-controls="p-temizlik" aria-selected="true">Temizlik</button>
+        <button role="tab" type="button" id="s-disk" aria-controls="p-disk" aria-selected="false" tabindex="-1">Disk haritası</button>
+        <button role="tab" type="button" id="s-saglik" aria-controls="p-saglik" aria-selected="false" tabindex="-1">Sağlık</button>
+        <button role="tab" type="button" id="s-ince" aria-controls="p-ince" aria-selected="false" tabindex="-1">İnce ayar</button>
+        <button role="tab" type="button" id="s-indirme" aria-controls="p-indirme" aria-selected="false" tabindex="-1">İndirmeler</button>
+        <button role="tab" type="button" id="s-uygulama" aria-controls="p-uygulama" aria-selected="false" tabindex="-1">Uygulamalar</button>
+        <button role="tab" type="button" id="s-makro" aria-controls="p-makro" aria-selected="false" tabindex="-1">Makrolar</button>
+        <button role="tab" type="button" id="s-hiz" aria-controls="p-hiz" aria-selected="false" tabindex="-1">Hız testi</button>
+        <button role="tab" type="button" id="s-erisim" aria-controls="p-erisim" aria-selected="false" tabindex="-1">İnternet erişimi</button>
+      </div>
+      <div class="paneller">
+        <div role="tabpanel" id="p-temizlik" aria-labelledby="s-temizlik">
+          <div class="ekran"><img src="gorsel/temizlik.webp" width="1600" height="918" loading="lazy" alt="Gereksiz dosyalar listesi"></div>
+          <p>Geçici dosyaları, çökme kayıtlarını ve tarayıcı önbelleğini temizler, silmeden önce sorar. Arka plan hizmetlerini ve Windows ile açılan uygulamaları da buradan yönetirsin.</p>
+        </div>
+        <div role="tabpanel" id="p-disk" aria-labelledby="s-disk" hidden>
+          <div class="ekran"><img src="gorsel/buyuk-dosyalar.webp" width="1600" height="1129" loading="lazy" alt="Klasör ağacı ve renkli disk haritası"></div>
+          <p>Her kutu bir dosya. Kutu ne kadar büyükse dosya o kadar yer kaplar. Yalnızca gösterir, hiçbir şeyi silmez.</p>
+        </div>
+        <div role="tabpanel" id="p-saglik" aria-labelledby="s-saglik" hidden>
+          <div class="ekran"><img src="gorsel/saglik.webp" width="1600" height="1129" loading="lazy" alt="Sıcaklık, pil ve disk sağlığı"></div>
+          <p>Disklerin ve pilin durumunu donanımın kendi kayıtlarından okur. Yedek almanı gerektiren bir sorun görürse söyler.</p>
+        </div>
+        <div role="tabpanel" id="p-ince" aria-labelledby="s-ince" hidden>
+          <div class="ekran"><img src="gorsel/ince-ayar.webp" width="1600" height="918" loading="lazy" alt="Açılıp kapatılabilen sekiz Windows ayarı"></div>
+          <p>Animasyonlar, Başlat menüsü önerileri ve reklam kimliği gibi 8 Windows ayarı. Hepsini tek tek geri alabilirsin.</p>
+        </div>
+        <div role="tabpanel" id="p-indirme" aria-labelledby="s-indirme" hidden>
+          <div class="ekran"><img src="gorsel/indirmeler.webp" width="1600" height="918" loading="lazy" alt="İndirmeler sayfası ve tarayıcı bağlama adımları"></div>
+          <p>Brave, Chrome ve Edge eklentisi sayfadaki video, resim ve dosyaları listeler, seçtiklerini Kalymos indirir. Bağlantı koparsa kaldığı yerden sürer. YouTube ve Netflix gibi sitelerin korumalı videoları indirilemez.</p>
+        </div>
+        <div role="tabpanel" id="p-uygulama" aria-labelledby="s-uygulama" hidden>
+          <div class="ekran"><img src="gorsel/uygulamalar.webp" width="1600" height="918" loading="lazy" alt="Önerilen uygulamalar ve toplu kurulum listesi"></div>
+          <p>14 kategoride 175 uygulamadan istediklerini işaretle, tek tuşla kur. Yeni bilgisayar için hazır bir paket de var. Kurulum Microsoft'un winget aracıyla yapılır.</p>
+        </div>
+        <div role="tabpanel" id="p-makro" aria-labelledby="s-makro" hidden>
+          <div class="ekran"><img src="gorsel/makrolar.webp" width="1600" height="918" loading="lazy" alt="Otomatik tıklama ayarları"></div>
+          <p>Senin yerine tıklar ya da tuşa basar. Hızı, noktayı ve başlatma tuşunu sen seçersin. Çevrimiçi oyunların çoğunda otomatik tıklama yasaktır ve hesabın kapatılabilir.</p>
+        </div>
+        <div role="tabpanel" id="p-hiz" aria-labelledby="s-hiz" hidden>
+          <div class="ekran"><img src="gorsel/hiz-testi.webp" width="1600" height="918" loading="lazy" alt="Göstergeli internet hız testi"></div>
+          <p>İndirme ve yükleme hızını, ping'i, paket kaybını ve DNS süresini ölçer. Test M-Lab sunucularını kullanır. M-Lab IP adresini, tarihi ve sonucu herkese açık yayınlar, bu yüzden sen onaylamadan başlamaz.</p>
+        </div>
+        <div role="tabpanel" id="p-erisim" aria-labelledby="s-erisim" hidden>
+          <div class="ekran"><img src="gorsel/erisim.webp" width="1600" height="918" loading="lazy" alt="İnternet erişimi sayfası"></div>
+          <p>Erişim engelleri için açık kaynaklı GoodbyeDPI'yi resmi sayfasından indirip çalıştırır. FPS'e etkisi yoktur. Bazı antivirüsler uyarı verebilir, VALORANT ya da FACEIT oynuyorsan kapalı tut.</p>
+        </div>
+      </div>
+    </div>
+
+    <h3>Araç kutusunda ayrıca</h3>
+    <dl class="araclar">
+      <div><dt>FPS göstergesi</dt><dd>FPS, en düşük %1 ve sıcaklık ekranın köşesinde.</dd></div>
+      <div><dt>Windows onarımı</dt><dd>Disk hatalarını tarar, bozulan sistem dosyalarını onarır.</dd></div>
+      <div><dt>Sürücüler</dt><dd>Sürücüleri listeler, yedekler ve geri yükler.</dd></div>
+      <div><dt>Klasör toplama</dt><dd>Dağınık klasörü dosya türüne göre düzenler. Geri alınabilir.</dd></div>
+      <div><dt>Arşiv</dt><dd>7z ve ZIP oluşturur. RAR, ZIP ve 7z açar.</dd></div>
+      <div><dt>Yedekleme</dt><dd>Klasörlerini USB'ye kopyalar, sonra yalnızca değişenleri ekler.</dd></div>
+      <div><dt>Format sonrası kurulum</dt><dd>Uygulama listeni saklar, seçtiklerini geri kurar.</dd></div>
+      <div><dt>Görünüm</dt><dd>Tema, masaüstü resmi, fare imleci ve simgeler.</dd></div>
+      <div><dt>Pano geçmişi</dt><dd>Son 100 metni tutar. Diske yazmaz, kapanınca silinir.</dd></div>
+    </dl>
+  </section>
+
+  <section id="android">
+    <img src="gorsel/android.webp" width="540" height="1170" loading="lazy" alt="Kalymos Android: şifreli DNS açık, sağlayıcı listesi">
+    <div>
+      <h2>Telefonunda da var</h2>
+      <p>Android 8 ve üstü için hafif bir sürüm. 230 KB, reklamsız.</p>
+      <dl>
+        <div><dt>Şifreli DNS</dt><dd>Cloudflare, Google, Quad9, AdGuard ya da Yandex.</dd></div>
+        <div><dt>Temizlik</dt><dd>Önbellek, eski geçici dosyalar ve inen APK'lar. Dosyaları silmeden önce sorar.</dd></div>
+        <div><dt>Telefon durumu</dt><dd>RAM, depolama, pil sıcaklığı ve pil durumu.</dd></div>
+        <div><dt>Discord erişimi</dt><dd>Ağın engelliyorsa bağlantıyı bölerek açmayı dener. Her sağlayıcıda çalışmayabilir.</dd></div>
+      </dl>
+      <a class="dugme" href="https://github.com/Batuhime/Kalymos/raw/main/android/Kalymos.apk">APK dosyasını indir</a>
+      <p class="kucuk">Play Store'da olmadığı için Android "bilinmeyen kaynak" izni ister. DNS, Android'de VPN olarak görünür ve başka bir VPN ile aynı anda çalışmaz.</p>
+    </div>
+  </section>
+
+  <section id="sorular">
+    <h2>İndirmeden önce</h2>
+    <div class="sss">
+      <details open><summary>FPS'im ne kadar artar?</summary><p>Bilgisayarına ve oyuna bağlı, bu yüzden sayı vermiyoruz. Arka plan işlemciyi yoruyorsa fark görebilirsin. Sınır ekran kartındaysa oyunun grafik ayarları daha çok işe yarar.</p></details>
+      <details><summary>Windows neden "Bilinmeyen yayımcı" diyor?</summary><p>Kalymos'un ücretli bir kod imzalama sertifikası yok. Dosyayı buradan indirdiysen <b>Ek bilgi</b>, ardından <b>Yine de çalıştır</b> ile açabilirsin.</p></details>
+      <details><summary>Neden yönetici izni istiyor?</summary><p>Windows hizmetlerini durdurmak ve bazı sistem ayarlarını değiştirmek için.</p></details>
+      <details><summary>Kapattığı uygulamalar geri açılır mı?</summary><p>Hayır. Ayarlar ve durdurulan hizmetler geri gelir, kapanan uygulamaları sen açarsın. Başlamadan önce işini kaydet.</p></details>
+      <details><summary>Oyun sırasında bilgisayar kapanırsa ne olur?</summary><p>Değişiklikler önceden kaydedilir. Kalymos'u bir daha açtığında ayarların geri alınır.</p></details>
+      <details><summary>Nasıl güncellenir?</summary><p>Yeni sürüm çıkınca uygulamada <b>Güncelle</b> düğmesi görünür. İndirilen dosya kurulmadan önce doğrulanır.</p></details>
+    </div>
+  </section>
+
+  <section class="son">
+    <h2>Dalışa hazır mısın?</h2>
+    <a class="dugme" href="https://github.com/Batuhime/Kalymos/releases/latest/download/Kalymos.exe">Windows için indir</a>
+  </section>
+</main>
+
+<footer>
+  <span>Batuhime tarafından yapıldı. Ekran görüntüleri örnek verilerle hazırlandı.</span>
+  <span class="alt">
+    <a href="https://github.com/Batuhime/Kalymos/releases">Tüm sürümler</a>
+    <a href="https://github.com/Batuhime/Kalymos/issues">Sorun bildir</a>
+    <a href="https://github.com/Batuhime/Kalymos/blob/main/LISANSLAR.txt">Lisanslar</a>
+  </span>
+</footer>
+</body>
+</html>
